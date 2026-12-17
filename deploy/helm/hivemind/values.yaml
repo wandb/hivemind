@@ -383,7 +383,7 @@ clickhouse:
   image:
     repository: clickhouse/clickhouse-server
     # LTS line; keep in lockstep with selfhost/docker-compose.yml.
-    tag: "26.3"
+    tag: "26.3.62.3"
     pullPolicy: IfNotPresent
   database: agentstream
   user: default

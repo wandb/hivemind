@@ -7,6 +7,10 @@ Architecture and rationale: [self-hosting-design.md](https://hivemind.wandb.tool
 
 ## Requirements
 
+External ClickHouse deployments require version **26.2 or newer** for the native
+search text indexes (migration 0070). Upgrade before applying this migration.
+The bundled Compose configurations use ClickHouse 26.3.
+
 - A Linux VM reachable from the internet (the collaborative features are the
   point — your team's daemons and browsers need to reach it). **4 GB RAM /
   2 vCPU minimum**; ClickHouse is the resource floor.

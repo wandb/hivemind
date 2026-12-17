@@ -27,7 +27,7 @@ services:
     # .github/workflows/python.yml (test-api) — migrations are exercised
     # against this version. Needs >= 25.8: migration 0004's vector
     # similarity index was experimental before that.
-    image: clickhouse/clickhouse-server:26.3
+    image: clickhouse/clickhouse-server:26.3.62.3
     restart: unless-stopped
     environment:
       - CLICKHOUSE_DB=${CLICKHOUSE_DB:-agentstream}

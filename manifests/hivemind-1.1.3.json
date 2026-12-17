@@ -1,0 +1,21 @@
+{
+  "version": "1.1.3",
+  "minimum_supported": "1.1.3",
+  "released_at": "2026-12-17T22:13:58Z",
+  "rollout_percentage": 100,
+  "platforms": {
+    "darwin-arm64": {
+      "binary_url": "https://github.com/wandb/hivemind/releases/download/v1.1.3/hivemind-darwin-arm64",
+      "binary_sha256": "9427fa85fd0e1fc168a7d00b6724924eb64face3e09d17420ad6150a4fcff407",
+      "team_id": "5DTHBP38WM"
+    },
+    "linux-x86_64": {
+      "binary_url": "https://github.com/wandb/hivemind/releases/download/v1.1.3/hivemind-linux-x86_64",
+      "binary_sha256": "dcd3495a4949bc6faf4341ead6b7c482f17b24c9908402453fb7d1f39cf6f779"
+    },
+    "linux-arm64": {
+      "binary_url": "https://github.com/wandb/hivemind/releases/download/v1.1.3/hivemind-linux-arm64",
+      "binary_sha256": "9e0a2eb5af5b2469ae68ef85d8e80797139fc4bd38a872d8e2080f8a099df594"
+    }
+  }
+}

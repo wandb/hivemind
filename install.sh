@@ -698,7 +698,7 @@ if [ "$IS_UPGRADE" -eq 1 ] && [ "$FORCE" -ne 1 ]; then
   if [ "$DRY_RUN" -eq 1 ]; then
     log "(dry-run) would restart the daemon (existing service detected)"
   elif [ "$TTY_OK" -eq 1 ]; then
-    log "Existing service detected — restarting the daemon onto v$VERSION..."
+    log "Existing service detected — applying v$VERSION..."
     if "$INSTALL_PATH" restart >&2 < "$TTY_DEV"; then
       RESTARTED=1
     else
@@ -711,10 +711,9 @@ fi
 if [ "$RESTARTED" -eq 1 ]; then
   cat <<EOS >&2
 
-${C_GREEN}✓${C_RESET} ${C_BOLD}hivemind upgraded to v$VERSION and the daemon restarted${C_RESET}
+${C_GREEN}✓${C_RESET} ${C_BOLD}hivemind upgraded to v$VERSION${C_RESET}
 
-Run \`hivemind status\` to confirm, or \`hivemind doctor\` if anything
-looks off. The daemon keeps itself up to date automatically from here.
+Run \`hivemind status\` to check the daemon state.
 EOS
 elif [ "$IS_UPGRADE" -eq 1 ]; then
   cat <<EOS >&2
